@@ -1,0 +1,7 @@
+<?xml version='1.0' encoding='utf-8'?>
+<resources>
+    <string name="app_name">Babita &amp; Gynu: Subway Run</string>
+    <string name="title_activity_main">Babita &amp; Gynu: Subway Run</string>
+    <string name="package_name">com.heroic1232y.babitagynu</string>
+    <string name="custom_url_scheme">com.heroic1232y.babitagynu</string>
+</resources>
